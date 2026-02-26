@@ -1,0 +1,14 @@
+[package]
+name = "huffman-core"
+description = "A pedagogical and production-viable Huffman coding library"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+thiserror = "2"
+
+[dev-dependencies]
+proptest = "1"

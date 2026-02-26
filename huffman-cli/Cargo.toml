@@ -1,0 +1,17 @@
+[package]
+name = "huffman-cli"
+description = "A command-line Huffman compression tool"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "huffman"
+path = "src/main.rs"
+
+[dependencies]
+huffman-core = { path = "../huffman-core" }
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
