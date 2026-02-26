@@ -40,7 +40,7 @@ use crate::tree::{HuffmanCode, HuffmanNode, HuffmanTree};
 /// ```
 pub fn encode_bytes(data: &[u8], tree: &HuffmanTree<u8>) -> (Vec<u8>, u8) {
     // Build a lookup table for O(1) encoding.
-    let mut lookup = [None; 256];
+    let mut lookup = [const{None}; 256];
     for (sym, code) in tree.code_table() {
         lookup[*sym as usize] = Some(code.clone());
     }

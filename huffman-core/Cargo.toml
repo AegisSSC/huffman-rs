@@ -12,3 +12,15 @@ thiserror = "2"
 
 [dev-dependencies]
 proptest = "1"
+
+[[example]]
+name = "01_abracadabra"
+path = "../examples/01_abracadabra.rs"
+
+[[example]]
+name = "02_entropy"
+path = "../examples/02_entropy.rs"
+
+[[example]]
+name = "03_compression"
+path = "../examples/03_compression.rs"

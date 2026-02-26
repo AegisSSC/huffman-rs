@@ -78,7 +78,7 @@ cargo bench -p huffman-bench
 cargo bench -p huffman-bench -- construction
 
 # Generate HTML report
-cargo bench -p huffman-bench -- --output-format html
+cargo bench -p huffman-bench
 ```
 
 ## License

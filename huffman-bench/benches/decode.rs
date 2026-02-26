@@ -88,6 +88,9 @@ fn bench_decode(c: &mut Criterion) {
                                 decoder = coding.decoder(); // reset for next symbol
                             }
                             minimum_redundancy::DecodingResult::Incomplete => {}
+                            minimum_redundancy::DecodingResult::Invalid => {
+                                panic!("Invaldi code encountered during decoding.")
+                            }
                         }
                     }
                     black_box(decoded)
